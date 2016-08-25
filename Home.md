@@ -5,12 +5,16 @@ _**# Bitwise Hackathon.**_
 **Goal**
 
 Get some attention. Get a job.
+
 ***
+
 **Rules**
    * In order for your submission to count, it must be pushed to a Github repository under your own Github handle. 
    * Final product must use Twitter Bootstrap, and must be responsive. 
    * Must use the MEAN stack (http://en.wikipedia.org/wiki/MEAN).
+
 ***
+
 **Build**
 
 Build a real‐time voting application for feature requests.
